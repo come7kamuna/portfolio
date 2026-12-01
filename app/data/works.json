@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "カレンダーメーカー",
+    "description": "オリジナルカレンダーをWeb上で作成・ダウンロードできるアプリ。",
+    "url": "https://calendar-maker.lolipop-now.app/",
+    "category": "tech",
+    "tags": ["Next.js", "デザイン"]
+  },
+  {
+    "id": 2,
+    "title": "OpenAI 対談ブログ",
+    "description": "OpenAI を使った対話形式のブログコンテンツ。",
+    "url": "https://www.smartsocial.co.jp/blog/chatgpt_interview_blog/",
+    "category": "tech",
+    "tags": ["OpenAI", "Wordpress", "API"]
+  },
+  {
+    "id": 3,
+    "title": "オリジナル柄生成アプリ",
+    "description": "名前や生年月日を入力でオリジナルの柄を生成するアプリ。",
+    "url": "https://rand-name-image-creator.pages.dev/",
+    "category": "tech",
+    "tags": ["Next.js", "デザイン"]
+  },
+  {
+    "id": 4,
+    "title": "LINE スタンプ",
+    "description": "オリジナルキャラクターのLINEスタンプ。",
+    "url": "https://store.line.me/stickershop/author/461659/ja",
+    "category": "creative",
+    "tags": ["イラスト", "LINE"]
+  },
+  {
+    "id": 5,
+    "title": "オリジナル T シャツ",
+    "description": "自分でデザインしたゆるいイラストのTシャツ。",
+    "url": "https://www.ttrinity.jp/shop/meganelife/design?from_shop_page=1&search_sort_type_id=1",
+    "category": "creative",
+    "tags": ["テキスタイル", "デザイン"]
+  },
+  {
+    "id": 6,
+    "title": "布パターン",
+    "description": "布のパターン柄。実際にプリントして自分でワンピースを作ったりもしました。",
+    "url": "https://realfabric.jp/search.php?search_action=search&list_id=emisetoguchi",
+    "category": "creative",
+    "tags": ["テキスタイル", "デザイン"]
+  },
+  {
+    "id": 7,
+    "title": "育児日記",
+    "description": "X / Instagram で公開している育児をテーマにしたイラストや漫画。",
+    "url": "",
+    "category": "creative",
+    "tags": ["イラスト", "育児"]
+  }
+]
