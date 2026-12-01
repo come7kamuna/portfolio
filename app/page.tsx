@@ -4,6 +4,7 @@ import About from "./components/About";
 import Skills from "./components/Skills";
 import Works from "./components/Works";
 import Contact from "./components/Contact";
+import RocketButton from "./components/RocketButton";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
         <Works />
         <Contact />
       </main>
+      <RocketButton />
     </>
   );
 }
