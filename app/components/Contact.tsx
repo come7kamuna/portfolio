@@ -8,32 +8,56 @@ const links = [
 
 export default function Contact() {
   return (
-    <section id="contact" className="py-24 px-6 max-w-3xl mx-auto text-center">
-      <FadeIn>
-        <h2 className="text-3xl font-bold mb-6">Contact</h2>
-      </FadeIn>
+    <section id="contact" className="overflow-hidden">
 
-      <FadeIn delay={0.1}>
-        <p className="text-gray-500 mb-12">
-          お仕事のご依頼・ご相談はお気軽にどうぞ。
-        </p>
-      </FadeIn>
+      {/* 山エリア（背景透明→グラデーションが見える） */}
+      <div className="relative pt-[38%]">
+        <img
+          src="/image/mt-back.svg"
+          alt=""
+          className="absolute bottom-0 left-0 w-full z-0"
+        />
+        <img
+          src="/image/mt-front.svg"
+          alt=""
+          className="absolute bottom-0 left-0 w-full z-10"
+        />
+      </div>
 
-      <FadeIn delay={0.2}>
-        <div className="flex justify-center gap-6 flex-wrap">
-          {links.map((link) => (
-            <a
-              key={link.label}
-              href={link.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-6 py-3 border border-gray-200 rounded-full text-sm text-gray-700 hover:border-black hover:text-black transition-colors"
-            >
-              {link.label}
-            </a>
-          ))}
+      {/* 緑エリア（コンテンツ） */}
+      <div
+        className="px-6 pt-0 pb-50 text-center"
+        style={{ backgroundColor: "#388e3c" }}
+      >
+        <div className="relative max-w-3xl mx-auto">
+          <FadeIn>
+            <h2 className="text-3xl font-bold mb-6 text-white">Contact</h2>
+          </FadeIn>
+
+          <FadeIn delay={0.1}>
+            <p className="mb-12 text-white/80">
+              お仕事のご依頼・ご相談はお気軽にどうぞ。
+            </p>
+          </FadeIn>
+
+          <FadeIn delay={0.2}>
+            <div className="flex justify-center gap-6 flex-wrap">
+              {links.map((link) => (
+                <a
+                  key={link.label}
+                  href={link.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-6 py-3 border border-white rounded-full text-sm text-white hover:bg-white hover:text-green-800 transition-colors"
+                >
+                  {link.label}
+                </a>
+              ))}
+            </div>
+          </FadeIn>
         </div>
-      </FadeIn>
+      </div>
+
     </section>
   );
 }

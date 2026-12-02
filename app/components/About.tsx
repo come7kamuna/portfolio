@@ -7,7 +7,7 @@ export default function About() {
         <h2 className="text-3xl font-bold mb-12 text-center">About</h2>
       </FadeIn>
 
-      <div className="flex flex-col gap-6 text-gray-600 leading-relaxed">
+      <div className="flex flex-col gap-6 leading-relaxed">
         <FadeIn delay={0.1}>
           <p>
             Ruby / Rails・PHP / Laravel をメインにWebエンジニアとして働いています。
@@ -24,23 +24,23 @@ export default function About() {
           </p>
         </FadeIn>
         <FadeIn delay={0.3}>
-          <p>料理も好きで、レシピを見ずに作るのが好きです。</p>
+          <p>料理も好きで、ブリまるまる一匹を捌いてみたり、牛タンを一本買いしてみたり、味噌やからすみ、梅干しを仕込んでみたり…と手のかかる作業が好きです。</p>
         </FadeIn>
       </div>
 
       <FadeIn delay={0.4}>
         <div className="mt-12 flex flex-wrap gap-4">
           <div className="flex flex-col gap-1">
-            <span className="text-xs text-gray-400 uppercase tracking-wide">Location</span>
+            <span className="text-xs uppercase tracking-wide">Location</span>
             <span className="text-sm font-medium">Japan</span>
           </div>
           <div className="flex flex-col gap-1">
-            <span className="text-xs text-gray-400 uppercase tracking-wide">Role</span>
+            <span className="text-xs uppercase tracking-wide">Role</span>
             <span className="text-sm font-medium">Web Engineer & Designer</span>
           </div>
           <div className="flex flex-col gap-1">
-            <span className="text-xs text-gray-400 uppercase tracking-wide">Interests</span>
-            <span className="text-sm font-medium">UI/UX・Illustration・Textile</span>
+            <span className="text-xs uppercase tracking-wide">Interests</span>
+            <span className="text-sm font-medium">UI/UX・Illustration</span>
           </div>
         </div>
       </FadeIn>

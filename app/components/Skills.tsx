@@ -18,14 +18,14 @@ export default function Skills() {
         {Object.entries(skills).map(([category, items], index) => (
           <FadeIn key={category} delay={index * 0.1}>
             <div key={category}>
-              <h3 className="text-sm text-gray-400 uppercase tracking-wide mb-4">
+              <h3 className="text-sm uppercase tracking-wide mb-4">
                 {category}
               </h3>
               <div className="flex flex-wrap gap-3">
                 {items.map((skill) => (
                   <span
                     key={skill}
-                    className="px-4 py-2 border border-gray-200 rounded-full text-sm text-gray-700"
+                    className="px-4 py-2 border rounded-full text-sm"
                   >
                     {skill}
                   </span>

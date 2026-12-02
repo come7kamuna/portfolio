@@ -9,7 +9,7 @@ export default function Hero() {
       className="min-h-screen flex flex-col items-center justify-center text-center px-6 pt-14"
     >
       <motion.h1
-        className="text-4xl md:text-6xl font-bold tracking-tight"
+        className="text-3xl md:text-4xl font-bold tracking-tight"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
@@ -18,7 +18,7 @@ export default function Hero() {
       </motion.h1>
 
       <motion.p
-        className="mt-4 text-lg md:text-xl text-gray-500"
+        className="font-dot-gothic mt-4 text-lg md:text-xl"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.2 }}
@@ -27,7 +27,7 @@ export default function Hero() {
       </motion.p>
 
       <motion.p
-        className="mt-6 text-sm text-gray-400"
+        className="mt-6 text-sm"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.4 }}
@@ -37,7 +37,7 @@ export default function Hero() {
 
       <motion.a
         href="#works"
-        className="mt-10 px-6 py-3 border border-black rounded-full text-sm hover:bg-black hover:text-white transition-colors"
+        className="mt-10 px-6 py-3 border border-white rounded-full text-sm hover:bg-[#3949ab] hover:text-white transition-colors"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.6 }}

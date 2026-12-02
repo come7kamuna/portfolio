@@ -63,9 +63,9 @@ export default function RocketButton() {
             <motion.div
               className="absolute left-1/2 -translate-x-1/2"
               style={{ top: "100%", marginTop: 4, transformOrigin: "top" }}
-              initial={{ scaleY: 0 }}
-              animate={{ scaleY: 1 }}
-              exit={{ scaleY: 0 }}
+              initial={{ scaleY: 0, scaleX: 0 }}
+              animate={{ scaleY: 1, scaleX: 1 }}
+              exit={{ scaleY: 0, scaleX: 0 }}
             >
               <Image
                 src={flameFrames[frameIndex]}

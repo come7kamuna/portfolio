@@ -29,8 +29,8 @@ export default function Works() {
               onClick={() => setActiveFilter(filter)}
               className={`px-5 py-2 rounded-full text-sm border transition-colors ${
                 activeFilter === filter
-                  ? "bg-black text-white border-black"
-                  : "bg-white text-gray-500 border-gray-200 hover:border-gray-400"
+                  ? "bg-[#311b92] text-white border-[#311b92]"
+                  : "bg-white text-[#311b92] hover:text-[#3949ab] hover:border-[#3949ab]"
               }`}
             >
               {filter === "all" ? "All" : filter === "tech" ? "Tech" : "Creative"}
@@ -45,18 +45,18 @@ export default function Works() {
           {filtered.map((work) => (
             <div
               key={work.id}
-              className="border border-gray-200 rounded-2xl p-6 flex flex-col gap-3 hover:shadow-md transition-shadow"
+              className="border rounded-2xl p-6 flex flex-col gap-3 hover:shadow-md transition-shadow"
             >
-              <span className="text-xs text-gray-400 uppercase tracking-wide">
+              <span className="text-xs uppercase tracking-wide">
                 {work.category}
               </span> 
               <h3 className="text-lg font-semibold">{work.title}</h3>
-              <p className="text-sm text-gray-500 flex-1">{work.description}</p>
+              <p className="text-sm flex-1">{work.description}</p>
               <div className="flex flex-wrap gap-2">
                 {work.tags.map((tag) => (
                   <span
                     key={tag}
-                    className="text-xs bg-gray-100 text-gray-600 px-2 py-1 rounded-full"
+                    className="text-xs bg-white text-[#311b92] border-[#311b92] px-2 py-1 rounded-full"
                   >
                     {tag}
                   </span>
@@ -67,7 +67,7 @@ export default function Works() {
                   href={work.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-sm text-black underline underline-offset-4 hover:opacity-60 transition-opacity"
+                  className="text-sm underline underline-offset-4 hover:opacity-60 transition-opacity"
                 >
                   サイトを見る →
                 </a>
